@@ -1,0 +1,21 @@
+[2026-12-07 23:37:22 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-07 23:37:22 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-07 23:37:26 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-07 23:37:26 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-07 23:37:34 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-07 23:37:35 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-07 23:37:37 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-07 23:37:38 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-07 23:39:44 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-07 23:39:44 UTC] Unhandled application exception | Error: Class "PhpOption\Some" not found
+[2026-12-08 21:23:35 UTC] PortalEmailService failed sending email | PHPMailer\PHPMailer\Exception: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+[2026-12-08 21:23:46 UTC] PortalEmailService failed sending email | PHPMailer\PHPMailer\Exception: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+[2026-12-08 21:25:35 UTC] PortalEmailService failed sending email | PHPMailer\PHPMailer\Exception: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+[2026-12-08 21:25:45 UTC] PortalEmailService failed sending email | PHPMailer\PHPMailer\Exception: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+[2026-12-08 21:57:26 UTC] PortalEmailService failed sending email | PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address.
+[2026-12-08 21:58:09 UTC] PortalEmailService failed sending email | PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address.
+[2026-12-08 22:00:01 UTC] PortalEmailService failed sending email | PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address.
+[2026-12-12 17:42:12 UTC] Unhandled application exception | ParseError: Unclosed '('
+[2026-12-12 17:42:21 UTC] Unhandled application exception | ParseError: Unclosed '('
+[2026-12-12 17:43:22 UTC] Unhandled application exception | ParseError: Unclosed '('
+[2026-12-12 17:43:33 UTC] Unhandled application exception | ParseError: Unclosed '('

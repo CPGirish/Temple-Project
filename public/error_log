@@ -1,0 +1,93 @@
+[07-Dec-2026 16:26:04 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:26:04 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:26:04 America/Boise] PHP Fatal error:  Uncaught Error: Failed opening required '/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php(45): {closure}('320cde22f66dd4f...', '/home3/skvhoust...')
+#1 /home3/skvhoust/skv-portal/vendor/autoload.php(22): ComposerAutoloaderInitafab6222790ef2c76f7b60e2022639fc::getLoader()
+#2 /home3/skvhoust/skv-portal/public/index.php(43): require_once('/home3/skvhoust...')
+#3 {main}
+  thrown in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:26:11 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:26:11 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:26:11 America/Boise] PHP Fatal error:  Uncaught Error: Failed opening required '/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php(45): {closure}('320cde22f66dd4f...', '/home3/skvhoust...')
+#1 /home3/skvhoust/skv-portal/vendor/autoload.php(22): ComposerAutoloaderInitafab6222790ef2c76f7b60e2022639fc::getLoader()
+#2 /home3/skvhoust/skv-portal/public/index.php(43): require_once('/home3/skvhoust...')
+#3 {main}
+  thrown in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:26:40 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:26:40 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:26:40 America/Boise] PHP Fatal error:  Uncaught Error: Failed opening required '/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php(45): {closure}('320cde22f66dd4f...', '/home3/skvhoust...')
+#1 /home3/skvhoust/skv-portal/vendor/autoload.php(22): ComposerAutoloaderInitafab6222790ef2c76f7b60e2022639fc::getLoader()
+#2 /home3/skvhoust/skv-portal/public/index.php(43): require_once('/home3/skvhoust...')
+#3 {main}
+  thrown in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:27:20 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:27:20 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:27:20 America/Boise] PHP Fatal error:  Uncaught Error: Failed opening required '/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php(45): {closure}('320cde22f66dd4f...', '/home3/skvhoust...')
+#1 /home3/skvhoust/skv-portal/vendor/autoload.php(22): ComposerAutoloaderInitafab6222790ef2c76f7b60e2022639fc::getLoader()
+#2 /home3/skvhoust/skv-portal/public/index.php(43): require_once('/home3/skvhoust...')
+#3 {main}
+  thrown in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:27:27 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:27:27 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:27:27 America/Boise] PHP Fatal error:  Uncaught Error: Failed opening required '/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php(45): {closure}('320cde22f66dd4f...', '/home3/skvhoust...')
+#1 /home3/skvhoust/skv-portal/vendor/autoload.php(22): ComposerAutoloaderInitafab6222790ef2c76f7b60e2022639fc::getLoader()
+#2 /home3/skvhoust/skv-portal/public/index.php(43): require_once('/home3/skvhoust...')
+#3 {main}
+  thrown in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:29:15 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:29:15 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:29:15 America/Boise] PHP Fatal error:  Uncaught Error: Failed opening required '/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php(45): {closure}('320cde22f66dd4f...', '/home3/skvhoust...')
+#1 /home3/skvhoust/skv-portal/vendor/autoload.php(22): ComposerAutoloaderInitafab6222790ef2c76f7b60e2022639fc::getLoader()
+#2 /home3/skvhoust/skv-portal/public/index.php(43): require_once('/home3/skvhoust...')
+#3 {main}
+  thrown in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:30:58 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:30:58 America/Boise] PHP Warning:  require(/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:30:58 America/Boise] PHP Fatal error:  Uncaught Error: Failed opening required '/home3/skvhoust/skv-portal/vendor/composer/../symfony/polyfill-ctype/bootstrap.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php(45): {closure}('320cde22f66dd4f...', '/home3/skvhoust...')
+#1 /home3/skvhoust/skv-portal/vendor/autoload.php(22): ComposerAutoloaderInitafab6222790ef2c76f7b60e2022639fc::getLoader()
+#2 /home3/skvhoust/skv-portal/public/index.php(43): require_once('/home3/skvhoust...')
+#3 {main}
+  thrown in /home3/skvhoust/skv-portal/vendor/composer/autoload_real.php on line 41
+[07-Dec-2026 16:37:22 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:22 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:22 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:22 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:22 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:22 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:26 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:26 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:26 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:26 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:26 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:26 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:34 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:34 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:34 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:35 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:35 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:35 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:37 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:37 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:37 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:38 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:38 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:37:38 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:39:44 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:39:44 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:39:44 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:39:44 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:39:44 America/Boise] PHP Warning:  include(/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php): Failed to open stream: Permission denied in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
+[07-Dec-2026 16:39:44 America/Boise] PHP Warning:  include(): Failed opening '/home3/skvhoust/skv-portal/vendor/composer/../phpoption/phpoption/src/PhpOption/Some.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/skvhoust/skv-portal/vendor/composer/ClassLoader.php on line 576
